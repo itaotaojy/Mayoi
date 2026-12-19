@@ -7,6 +7,7 @@ needs a `## <version>` section here, or its build fails.
 
 - Ctrl+V in Markdown saves a pasted picture beside the note and inserts `![[image.png]]` to show it.
 - Renaming or moving a file in the Explorer updates all links to it across the vault's notes, open or not.
+- New mayoi-book app icon: an amber open book and M on indigo.
 
 ## 0.23.12
 
