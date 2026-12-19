@@ -6,6 +6,7 @@ needs a `## <version>` section here, or its build fails.
 ## Unreleased
 
 - Ctrl+V in Markdown saves a pasted picture beside the note and inserts `![[image.png]]` to show it.
+- Renaming or moving a file in the Explorer updates all links to it across the vault's notes, open or not.
 
 ## 0.23.12
 
